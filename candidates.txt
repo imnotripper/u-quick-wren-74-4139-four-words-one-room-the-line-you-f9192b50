@@ -1,0 +1,17 @@
+Four Words, One Room: The Line You Said Out Loud — candidates
+Format: one text line, 1-140 chars, a sentence of direct speech a person said out loud
+in a room and immediately regretted, with at most one sentence of context before it.
+Char counts verified with Python (len() on the exact string).
+
+1. (126) At my sister's wedding, two hundred guests, microphone in hand: 'To the groom — may this marriage last longer than his first.'
+2. (105) In a packed waiting room I smiled at the woman by the door: 'So — when are you due?' She wasn't pregnant.
+3. (114) Mid-interview, trying to sound confident: 'My greatest weakness is honesty.' Then, helpfully: 'Also, I lie a lot.'
+4. (110) At the wake, to the widow: 'He looks so peaceful.' She stared. 'He's been dead three days. Of course he does.'
+5. (118) I walked into the boardroom, saw the CEO, and said: 'You must be the new intern — the real boss is much older, right?'
+6. (114) First day teaching, thirty teenagers staring: 'Right, settle down — I'm your substitute, and frankly, so are you.'
+7. (104) In a crowded lift I turned to the bald man beside me and said: 'I love what you've done with your hair.'
+8. (123) At dinner I asked my host: 'Is this your mum's recipe?' She said: 'It is. She died last week. I cooked it for her funeral.'
+9. (117) Holding the gift, I beamed: 'Twins! Double the trouble!' The room went quiet. 'It's one baby. I just look like this.'
+10. (132) In the client meeting I meant to say 'let's circle back' and instead said: 'Let's just admit this whole project is a dumpster fire.'
+
+WINNER: #1 (126 chars)
